@@ -12,6 +12,18 @@
   gap: 4px;
 }
 
+.contact{
+  text-decoration: none;
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+.contact:hover {
+  color: var(--color-primary);
+  cursor: pointer;
+  color: var(--color-primary);
+}
+
 .contact-form label {
   font-weight: 600;
   font-size: 14px;
