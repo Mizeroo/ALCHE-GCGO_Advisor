@@ -1,0 +1,72 @@
+/* landing.css — styles for index.html: the hero intro + the validated form */
+
+.hero {
+  text-align: center;
+  padding-top: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  width: 100%;
+  height: auto;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: var(--space-xs);
+}
+
+.hero-paragraphy {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  width: 100% ;
+  margin: 0 auto;
+  padding-top: var(--space-md);
+
+}
+.hero p {
+  color: var(--color-text-muted);
+  width: 100%;
+  margin: 0 auto;
+  font-size: 20px;
+}
+
+.landing-form {
+  max-width: 460px;
+  margin: var(--space-lg) auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.landing-form label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: var(--space-sm);
+}
+
+.landing-form input {
+  padding: 10px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 15px;
+}
+
+/* Real-time validation state colors, toggled by validation.js */
+.landing-form input.is-valid {
+  border-color: #2e7d32; /* green */
+}
+
+.landing-form input.is-invalid {
+  border-color: #c0392b; /* red */
+}
+
+.error-message {
+  color: #c0392b;
+  font-size: 13px;
+  min-height: 16px; /* reserves space so the layout doesn't jump when an error appears */
+}
+
+.landing-form .btn {
+  margin-top: var(--space-md);
+}

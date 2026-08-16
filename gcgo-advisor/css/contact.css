@@ -1,0 +1,56 @@
+/* contact.css — styles for contact.html: the validated feedback form */
+
+.lede {
+  color: var(--color-text-muted);
+  margin: var(--space-sm) 0 var(--space-lg);
+}
+
+.contact-form {
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-form label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: var(--space-sm);
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: 15px;
+}
+
+/* Real-time validation state colors, toggled by validation.js */
+.contact-form input.is-valid,
+.contact-form textarea.is-valid {
+  border-color: #2e7d32;
+}
+
+.contact-form input.is-invalid,
+.contact-form textarea.is-invalid {
+  border-color: #c0392b;
+}
+
+.error-message {
+  color: #c0392b;
+  font-size: 13px;
+  min-height: 16px;
+}
+
+.contact-form .btn {
+  margin-top: var(--space-md);
+  align-self: flex-start;
+}
+
+.form-status {
+  font-size: 14px;
+  color: var(--color-primary);
+  margin-top: var(--space-xs);
+}

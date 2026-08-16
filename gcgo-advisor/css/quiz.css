@@ -1,0 +1,163 @@
+/* quiz.css — styles for quiz.html: header row, progress bar, locked
+   banner, question card, options, hotspot image, and audio controls. */
+
+.quiz-header {
+  margin-bottom: var(--space-md);
+}
+
+.quiz-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+}
+
+.quiz-count {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ---- Timer pill ---- */
+.timer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: 600;
+}
+
+/* Turns red once under 30 seconds are left — added by timer.js */
+.timer-warning {
+  border-color: #c0392b;
+  color: #c0392b;
+}
+
+/* ---- Progress bar ---- */
+.progress-track {
+  width: 100%;
+  height: 8px;
+  background: var(--color-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--color-primary);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+/* ---- Locked banner shown when the timer runs out ---- */
+.locked-banner {
+  display: none;
+  background: #fbeee0;
+  border: 1px solid var(--color-accent);
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-md);
+  font-size: 14px;
+}
+
+/* ---- Quiz card ---- */
+.quiz-card {
+  text-align: center;
+}
+
+.question-text {
+  font-size: 22px;
+  margin-bottom: var(--space-lg);
+}
+
+/* ---- Answer option buttons ---- */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.option {
+  width: 100%;
+  padding: var(--space-sm);
+  font-size: 15px;
+  font-family: var(--font-body);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  cursor: pointer;
+  text-align: left;
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--color-primary);
+}
+
+.option:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* ---- Hotspot image question ---- */
+.hotspot-image {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-lg);
+  background: linear-gradient(135deg, #cfe3d8, #f0e6d2);
+  border: 1px solid var(--color-border);
+}
+
+.hotspot-point {
+  position: absolute;
+  transform: translate(-50%, -50%); /* centers the dot ON the coordinate, not below-right of it */
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: white;
+  font-weight: 700;
+  border: 3px solid white;
+  cursor: pointer;
+}
+
+.hotspot-point:hover:not(:disabled) {
+  background: var(--color-accent);
+}
+
+.hotspot-point:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---- Audio question controls ---- */
+.audio-wrap {
+  margin-bottom: var(--space-lg);
+}
+
+.audio-controls {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-xs);
+}
+
+.audio-btn {
+  padding: 8px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.audio-btn:hover {
+  background: var(--color-bg);
+}

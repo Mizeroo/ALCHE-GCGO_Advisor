@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCGO Advisor - Landing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" stroke="#0E6B57" stroke-width="1.6"/>
+        <path d="M12 6 L14 12 L12 18 L10 12 Z" fill="#E2A63B"/>
+      </svg>
+      GCGO advisor
+    </div>
+    <ul class="navbar-links">
+      <li><a href="index.html" class="active">Landing</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="results.html">Results</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="hero">
+      <h1>Take a short interactive quiz to discover which Global Citizenship & Goals (GCGO) category best matches your personal interests.</h1>
+      <div class="hero-paragraphy">
+        <p>
+          <span style="font-weight: 900; color: var(--color-text);"><i>Who Are we:</i></span>
+          GCGO Advisor is a short interactive quiz built for ALCHE students to help you connect your personal interests to a real Global Citizenship & Goals (GCGO) category — Education, Health, Climate Change, or Women Empowerment.
+        </p>
+        <p>
+          <span style="font-weight: 900; color: var(--color-text);"><i>Why We exist:</i></span>
+          ALCHE's GCGO program asks every student to look past the classroom and engage with real challenges facing their communities. But with four very different categories to choose from, it's not always obvious where your own interests actually fit. This quiz exists to make that decision a little less abstract — instead of picking a category off a list, you answer questions about what you'd actually want to spend your time on, and let your answers point you somewhere.
+        </p>
+        <p>
+          <span style="font-weight: 900; color: var(--color-text);"><i>How it works:</i></span>
+          You'll answer 8 short questions — a mix of text choices, one image you click on, and one you'll listen to — in under 3 minutes. Based on your answers, you'll get a category that best matches your interests, along with a short explanation and a suggested next step you can actually act on.
+        </p>
+      </div>
+    </div>
+
+    <!-- Real-time validated form: every field checks itself as the student types (input event),
+         showing an inline error message below the field instead of a browser alert() popup. -->
+    <form class="landing-form" id="landingForm" novalidate>
+      <label for="fullName">Full name</label>
+      <input type="text" id="fullName" name="fullName" placeholder="e.g. Laetitia Mizero" required>
+      <span class="error-message" id="nameError"></span>
+
+      <label for="email">Institutional email</label>
+      <input type="text" id="email" name="email" placeholder="e.g. l.mizero@alustudent.com" required>
+      <span class="error-message" id="emailError"></span>
+
+      <label for="studentId">Student ID</label>
+      <input type="text" id="studentId" name="studentId" placeholder="e.g. ALC123456" required>
+      <span class="error-message" id="idError"></span>
+
+      <label for="phone">Phone number</label>
+      <input type="text" id="phone" name="phone" placeholder="e.g. +23058123456" required>
+      <span class="error-message" id="phoneError"></span>
+
+      <button type="submit" class="btn">Continue to quiz</button>
+    </form>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="#0E6B57" stroke-width="1.6"/>
+            <path d="M12 6 L14 12 L12 18 L10 12 Z" fill="#E2A63B"/>
+          </svg>
+          GCGO advisor
+        </div>
+        <p class="footer-tagline">Connecting ALCHE students to Education, Health, Climate Change, and Women Empowerment opportunities through a short interactive quiz.</p>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Explore</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Landing</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Connect</div>
+        <ul class="footer-links">
+          <li><a href="https://github.com/Mizeroo" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/laetitia-mizero-2a04aa28b" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 GCGO Advisor &middot; Built by Laetitia Mizero for the ALCHE Frontend Web Development summative</div>
+  </footer>
+
+  <script src="js/validation.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

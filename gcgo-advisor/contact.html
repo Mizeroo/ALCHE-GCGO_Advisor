@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCGO Advisor - Contact</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" stroke="#0E6B57" stroke-width="1.6"/>
+        <path d="M12 6 L14 12 L12 18 L10 12 Z" fill="#E2A63B"/>
+      </svg>
+      GCGO advisor
+    </div>
+    <ul class="navbar-links">
+      <li><a href="index.html">Landing</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="results.html">Results</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1>Get in touch</h1>
+    <p class="lede">
+      Built by Laetitia Mizero (l.mizero@alustudent.com) for the ALCHE
+      Frontend Web Development summative.
+      <a href="https://github.com/Mizeroo" target="_blank" rel="noopener">View the GitHub repository</a>.
+    </p>
+
+    <form class="card contact-form" id="contactForm" novalidate>
+      <label for="contactName">Name</label>
+      <input type="text" id="contactName" name="contactName" required>
+      <span class="error-message" id="contactNameError"></span>
+
+      <label for="contactEmail">Email</label>
+      <input type="text" id="contactEmail" name="contactEmail" required>
+      <span class="error-message" id="contactEmailError"></span>
+
+      <label for="contactMessage">Message</label>
+      <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+      <span class="error-message" id="contactMessageError"></span>
+
+      <button type="submit" class="btn">Send message</button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="#0E6B57" stroke-width="1.6"/>
+            <path d="M12 6 L14 12 L12 18 L10 12 Z" fill="#E2A63B"/>
+          </svg>
+          GCGO advisor
+        </div>
+        <p class="footer-tagline">Connecting ALCHE students to Education, Health, Climate Change, and Women Empowerment opportunities through a short interactive quiz.</p>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Explore</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Landing</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Connect</div>
+        <ul class="footer-links">
+          <li><a href="https://github.com/Mizeroo" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/laetitia-mizero-2a04aa28b" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 GCGO Advisor &middot; Built by Laetitia Mizero for the ALCHE Frontend Web Development summative</div>
+  </footer>
+
+  <script src="js/validation.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCGO Advisor - Quiz</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" stroke="#0E6B57" stroke-width="1.6"/>
+        <path d="M12 6 L14 12 L12 18 L10 12 Z" fill="#E2A63B"/>
+      </svg>
+      GCGO advisor
+    </div>
+    <ul class="navbar-links">
+      <li><a href="index.html">Landing</a></li>
+      <li><a href="quiz.html" class="active">Quiz</a></li>
+      <li><a href="results.html">Results</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="quiz-header">
+      <div class="quiz-header-row">
+        <span class="quiz-count" id="questionCount">Question 1 of 8</span>
+        <span class="timer" id="timerPill">
+          <span aria-hidden="true">&#9203;</span>
+          <span id="timerLabel">02:00</span>
+        </span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Quiz progress">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <div class="locked-banner" id="lockedBanner" role="alert"></div>
+
+    <div class="card quiz-card" id="quizCard">
+      <!-- Rendered dynamically by js/main-quiz.js -->
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="#0E6B57" stroke-width="1.6"/>
+            <path d="M12 6 L14 12 L12 18 L10 12 Z" fill="#E2A63B"/>
+          </svg>
+          GCGO advisor
+        </div>
+        <p class="footer-tagline">Connecting ALCHE students to Education, Health, Climate Change, and Women Empowerment opportunities through a short interactive quiz.</p>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Explore</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Landing</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Connect</div>
+        <ul class="footer-links">
+          <li><a href="https://github.com/Mizeroo" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/laetitia-mizero-2a04aa28b" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 GCGO Advisor &middot; Built by Laetitia Mizero for the ALCHE Frontend Web Development summative</div>
+  </footer>
+
+  <script src="js/trackInfo.js"></script>
+  <script src="js/timer.js"></script>
+  <script src="js/quizData.js"></script>
+  <script src="js/hotspot.js"></script>
+  <script src="js/audioControls.js"></script>
+  <script src="js/main-quiz.js"></script>
+</body>
+</html>

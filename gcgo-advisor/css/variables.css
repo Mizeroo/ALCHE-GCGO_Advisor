@@ -1,0 +1,52 @@
+/* variables.css
+   Central place for colors, fonts, and spacing.
+   Every other CSS file reads these instead of hardcoding values,
+   so changing a color here updates it everywhere on the site. */
+
+:root {
+
+  /* Deep teal green, taken from the circle in the logo.
+     Used for: nav text, headings, primary buttons. */
+  --color-primary: seagreen;
+
+  /* Warm mustard gold, taken from the triangle in the logo.
+     Used sparingly for: highlights, hover states, a selected quiz answer. */
+  --color-accent: goldenrod;
+
+  /* Warm, creamy off-white, like unbleached paper.
+     Used for: the page background. */
+  --color-bg: linen;
+
+  /* True white.
+     Used for: things that should visually "lift off" the background —
+     the nav bar, footer, and the quiz card itself. */
+  --color-surface: white;
+
+  /* Dark, neutral gray for body text. */
+  --color-text: darkslategray;
+
+  /* Medium gray.
+     Used for: secondary text, like "Question 1 of 10" or footer links. */
+  --color-text-muted: gray;
+
+  /* Light gray.
+     Used for: thin dividing lines, like under the nav bar or around the progress bar track. */
+  --color-border: gainsboro;
+
+
+  /* Fonts — matching the <link> tags already in quiz.html */
+  --font-heading: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing scale, in pixels — reuse these instead of random values,
+     so spacing stays consistent across the whole site. */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  /* Shared rounding and shadow, so every card looks consistent. */
+  --radius-md: 12px;
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
